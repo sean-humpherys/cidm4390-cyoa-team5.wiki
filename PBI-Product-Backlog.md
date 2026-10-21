@@ -14,3 +14,7 @@
 | Potential:  Create Player Character | Ryan| | | |
 | Potential:  Implement Language Selection Menu | Ryan | | | 
 | Potential:  Create Console-Based Main Menu | Ryan| | | 
+| Feature: Implement Weapon Options | Sina | | | |
+| Feature: Implement Create Race Features | Sina | | | |
+| Feature: Implement Settings options | Sina | | | |
+| Feature: Implement Saving/Loading options | Sina | | | |
