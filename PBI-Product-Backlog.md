@@ -9,4 +9,4 @@
 | Feature: Design and Implement Menu and player choice | John | | | |
 | Feature: Implement first Player Encounter | John | | | |
 | Feature: Implement Win mechanics/final encounter | John | | | |
-| Feature: Implement side quest | John | | | |
+| Feature: Implement end game screen | John | | | |
