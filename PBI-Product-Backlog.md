@@ -6,3 +6,7 @@
 | Feature: Implement Dragon Character and Attributes | Jonathan | | | |
 | Feature: Implement Dice Rolling and Weapon Mechanics | Jonathan | | | |
 | Feature: Implement Turn-Based Combat System | Jonathan | | | |
+| Feature: Design and Implement Menu and player choice | John | | | |
+| Feature: Implement first Player Encounter | John | | | |
+| Feature: Implement Win mechanics | John | | | |
+| Feature: Implement side quest | John | | | |
