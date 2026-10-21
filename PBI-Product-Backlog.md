@@ -10,5 +10,5 @@
 | Feature: Implement first Player Encounter | John | | | |
 | Feature: Implement Win mechanics/final encounter | John | | | |
 | Feature: Implement end game screen | John | | | |
-|Potential  Create Dragon Enemy Character | Ryan| | | |
-
+| Potential:  Create Dragon Enemy Character | Ryan| | | |
+| Potential:  Create Player Character | Ryan| | | |
